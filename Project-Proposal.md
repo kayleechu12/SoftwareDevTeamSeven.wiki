@@ -1,5 +1,5 @@
 ###  An overview of the system that is being built
-Our team plans to create a working third-person survival game based off the Unity engine while utilizing C# code. It will provide a new educational(?) entertainment experience in the world of video games. We want to make this product for the gaming community. 
+Our team plans to create a working third-person survival game based off the Unity engine while utilizing C# code. It will provide a new entertainment experience in the world of video games. We want to make this product for the gaming community. 
 
 ### What technology is required?
 For this project will we be using various software.
