@@ -12,5 +12,6 @@
 * Discuss who is speaking about what when the presentations take place
 * Ensure that the DevSetup environment is ready
 * Discuss fellow group member's questions/comments/concerns
+* Make sure Unity and Blender is installed (in addition to any other needed software)
 
 What was achieved:
