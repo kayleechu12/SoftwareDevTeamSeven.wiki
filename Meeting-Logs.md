@@ -1,6 +1,8 @@
 ## Date: 9/17/20
 ### Start Time: 4:28
-### End Time:
+### End Time: 5:28
+
+### Everyone attended the meeting.
 
 ### Upcoming Due Dates:
 * DevSetup (9/18)
