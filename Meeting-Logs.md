@@ -15,3 +15,10 @@
 * Make sure Unity and Blender is installed (in addition to any other needed software)
 
 What was achieved:
+* Members must download Unity and Blender
+* Add more details to the slide
+* Practice talking about assigned slides:
+> * Sutton - Techniques
+> * Kaylee - Attack of the ZomBEEs
+> * Gabe - Motivation
+> * Drew - Risks
