@@ -10,6 +10,7 @@
 * User Story (9/25)
 
 ### Goals:
+* Meeting next Monday after class
 * Make sure the powerpoint is meeting requirements
 * Discuss who is speaking about what when the presentations take place
 * Ensure that the DevSetup environment is ready
