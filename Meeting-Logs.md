@@ -28,7 +28,7 @@ What was achieved:
 
 ## Date: 9/21/20
 ### Start Time: 12:00 (noon)
-### End Time:
+### End Time: 12:26 PM
 
 ### Upcoming Due Dates:
 * Presentation (9/23)
