@@ -25,3 +25,23 @@ What was achieved:
 > * Kaylee - Attack of the ZomBEEs
 > * Gabe - Motivation
 > * Drew - Risks
+
+## Date: 9/21/20
+### Start Time: 12:00 (noon)
+### End Time:
+
+### Upcoming Due Dates:
+* Presentation (9/23)
+* User Story (9/25)
+
+
+
+### Goals:
+* Practice assigned slides:
+> * Sutton - Techniques
+> * Kaylee - Attack of the ZomBEEs
+> * Gabe - Motivation
+> * Drew - Risks
+* Discuss what is needed for the User Story and when we will take care of that.
+* Talk about the time of next meeting.
+* How is the Dev setup coming along?
