@@ -5,19 +5,19 @@
 As a user, I want to have the option to input my goals so that I enjoy doing my fitness program.
 ### Tasks:
 
-Add lose fat choice
-Add build muscle choice
-Add lose fat and build muscle choice
-Only allow users to select one option
-2:
-Title: User Information Input
-Priority: 1
-Units:
+* Add lose fat choice
+* Add build muscle choice
+* Add lose fat and build muscle choice
+* Only allow users to select one option
+### 2:
+### Title: User Information Input
+### Priority: 1
+### Units:
 As a user, I want the option to input my body metrics so that I can do a workout that fits my ability.
-Tasks:
+### Tasks:
 
-Research information needed for formulas
-Add text boxes and labels for user inputs
+* Research information needed for formulas
+* Add text boxes and labels for user inputs
 3:
 Title: Individualized Fitness Plan Generation
 Priority: 1
