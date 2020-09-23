@@ -1,9 +1,9 @@
-1:
-Title: Goal Input
-Priority: 1
-Units: 3
+### 1:
+### Title: Goal Input
+### Priority: 1
+### Units: 3
 As a user, I want to have the option to input my goals so that I enjoy doing my fitness program.
-Tasks:
+### Tasks:
 
 Add lose fat choice
 Add build muscle choice
