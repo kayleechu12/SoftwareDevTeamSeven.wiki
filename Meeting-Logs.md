@@ -49,7 +49,7 @@ What was achieved:
 * How is the Dev setup coming along?
 
 ## Date: 9/24/20
-### Start Time: 4:30
+### Start Time: 4:28
 ### End Time:
 
 ### Everyone attended the meeting.
