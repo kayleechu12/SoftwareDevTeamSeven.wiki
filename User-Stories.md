@@ -63,30 +63,3 @@ Most modern games have some sort of saving function. Since this game is not very
 ### Tasks:
 
 * Implement method to save game
-7:
-Title: Create Multiple Plans
-Priority: 3
-Units: 3
-As a user, I want to be able to create a new fitness plan whenever I want.
-Tasks:
-
-Implement page of previously generated plans
-Allow for user to change input values as they progress and save each new plan
-8:
-Title: Instruction Display
-Priority: 3
-Units: 1
-As a user, I want to be able to read instructions on how to use the software.
-Tasks:
-
-Create page with instructions and type out how to use the program and what the program is for
-9:
-Title: Workout Splits
-Priority: 4
-Units: 13
-As a user, I want to be able to specify how my workout plan is structured (push/pull/legs, upper/lower, etc.)
-Tasks:
-
-Research different types of workout splits
-Add option to specify workout split
-Incorporate new input into existing AI
