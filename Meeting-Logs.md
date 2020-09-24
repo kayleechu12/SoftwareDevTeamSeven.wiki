@@ -30,6 +30,8 @@ What was achieved:
 ### Start Time: 12:00 (noon)
 ### End Time: 12:26 PM
 
+### Everyone attended the meeting.
+
 ### Upcoming Due Dates:
 * Presentation (9/23)
 * User Story (9/25)
@@ -45,3 +47,23 @@ What was achieved:
 * Discuss what is needed for the User Story and when we will take care of that.
 * Talk about the time of next meeting.
 * How is the Dev setup coming along?
+
+## Date: 9/24/20
+### Start Time: 4:30
+### End Time:
+
+### Everyone attended the meeting.
+
+### Upcoming Due Dates:
+
+
+* User Story (9/25)
+* Code Design (10/9)
+* Code1 (10/23)
+* Phase 1 Report (10/30)
+
+### Goals:
+* Congratulate everyone on a great job presenting.
+* Discuss User Story
+* Discuss distribution of project
+* Discuss other upcoming due dates
