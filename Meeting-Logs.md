@@ -50,7 +50,7 @@ What was achieved:
 
 ## Date: 9/24/20
 ### Start Time: 4:28
-### End Time:
+### End Time: 5:08
 
 ### Everyone attended the meeting.
 
