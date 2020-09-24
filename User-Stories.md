@@ -1,61 +1,68 @@
 ### 1:
-### Title: Goal Input
-### Priority: 1
+### Title: Character/Enemy Movements
+### Priority: 10
 ### Units: 3
-As a user, I want to have the option to input my goals so that I enjoy doing my fitness program.
+Character and enemy movements are essential for a game
 ### Tasks:
 
-* Add lose fat choice
-* Add build muscle choice
-* Add lose fat and build muscle choice
-* Only allow users to select one option
+* Create attack movements
+* Create collection movements
+* Running movements (WASD keys)
+* Other related movements
+
 ### 2:
-### Title: User Information Input
-### Priority: 1
+### Title: Sound Effects
+### Priority: 5
 ### Units:
-As a user, I want the option to input my body metrics so that I can do a workout that fits my ability.
+Many would argue that a soundboard and soundtrack are critical to a game, but it is really only necessary for atmosphere and signifying an action has taken place.
 ### Tasks:
 
-* Research information needed for formulas
-* Add text boxes and labels for user inputs
-3:
-Title: Individualized Fitness Plan Generation
-Priority: 1
-Units: 40
-As a user, I want a fitness plan that is individualized to me based on my goals and body composition.
-Tasks:
+* Resource collection noise
+* Background music
+* Sound affects for attack
+* transportation noises
+### 3:
+### Title: Level Design
+### Priority: 7 
+### Units:
+Overworld placement and specifics needs to be figured out to ensure that the player has a smooth experience
+### Tasks:
 
-Create list of possible exercises
-Categorize list into specific muscle groups
-Further divide list into exercise classifications (single-joint, multi-joint, etc.)
-Research formulas for generating rep ranges, set numbers, and weight based on user input
-Create AI that generates workouts based on gathered information
-4:
-Title: Fitness Plan Display
-Priority: 1
-Units: 5
-As a user, I want my fitness plan to be displayed to me in an easy to read/understand format.
-Tasks:
+* Maps for each level
+* An objective for how many types of a certain material need to be gotten and a time limit
+* Potential boss battle with ZomBEE herd
+* Resource location (either randomly generated or planned out)
 
-Create display window/page
-Format display based on week/day with numbered labels for the week and muscle group labels for the day (Push/Pull/Legs)
-5: Fitness Plan Download
-Title:
-Priority: 2
-Units: 3
-As a user, I want to be able to download my fitness plan.
-Tasks:
+### 4:
+### Title: Modeling
+### Priority: 3
+### Units:
+A game with beautiful models are great and all, but not completely needed for a good game.
+### Tasks:
 
-Implement method for downloading fitness plan output
-6:
-Title: User Login
-Priority: 2
-Units: 5
-As a user, I want to be able to login and have my fitness plan saved.
-Tasks:
+* Main character
+* ZomBEEs
+* Resources
+* Scenery (trees, buildings, homes)
+* Vehicles
 
-Implement method for user login
-Implement method for storing user information
+### 5: 
+### Title: Documentation for how to play the game
+### Priority: 9
+### Units: 
+A player on occasion needs a reference guide to access in order to know the controls of the game.
+### Tasks:
+
+* Include an in-game pausing function that allows the player to access a controls menu.
+* Possibly add a text file into the zipped project folder as well.
+### 6:
+### Title: Potential Save Point
+### Priority: 2
+### Units: 
+Most modern games have some sort of saving function. Since this game is not very long, we are unsure if a saving function is necessary.
+### Tasks:
+
+* Implement method to save game
 7:
 Title: Create Multiple Plans
 Priority: 3
