@@ -67,3 +67,21 @@ What was achieved:
 * Discuss User Story
 * Discuss distribution of project
 * Discuss other upcoming due dates
+
+## Date: 9/30/20
+### Start Time: 11:37 am
+### End Time: 12:37 pm
+
+### Everyone attended the meeting.
+
+### Upcoming Due Dates:
+
+* Code Design (10/9)
+* Code1 (10/23)
+* Phase 1 Report (10/30)
+
+### Goals:
+* Ask if this time is good for everyone for regular meetings.
+* Discuss if everyone looked into resources for the project.
+* Discuss distribution of project
+* Discuss other upcoming due dates
