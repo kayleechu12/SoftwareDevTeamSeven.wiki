@@ -85,3 +85,20 @@ What was achieved:
 * Discuss if everyone looked into resources for the project.
 * Discuss distribution of project
 * Discuss other upcoming due dates
+
+## Date: 10/7/20
+### Start Time: 
+### End Time: 
+
+### Everyone attended the meeting.
+
+### Upcoming Due Dates:
+
+* Code Design (10/9)
+* Code1 (10/23)
+* Phase 1 Report (10/30)
+
+### Goals:
+* Discuss if everyone looked into resources for the project.
+* Discuss distribution of code design
+* Discuss other upcoming due dates
