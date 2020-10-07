@@ -87,8 +87,8 @@ What was achieved:
 * Discuss other upcoming due dates
 
 ## Date: 10/7/20
-### Start Time: 
-### End Time: 
+### Start Time: 11:30 am
+### End Time: 1:16 pm
 
 ### Everyone attended the meeting.
 
