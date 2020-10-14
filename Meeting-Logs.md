@@ -105,7 +105,7 @@ What was achieved:
 
 ## Date: 10/14/20
 ### Start Time: 11:30 am
-### End Time: 
+### End Time: 12:30 pm
 
 ### Everyone attended the meeting.
 
