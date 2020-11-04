@@ -155,3 +155,20 @@ What was achieved:
 * Discuss distribution of code
 * Presentation Prep
 * Discuss other upcoming due dates
+## Date: 11/2/20
+### Start Time: 11:50 am
+### End Time: 1:00 pm
+
+### Everyone attended the meeting.
+
+### Upcoming Due Dates:
+
+* UPDATED DUE DATE
+* Demo Presentation Discussions (11/4)
+* Code 2 Beginning shortly
+
+### Goals:
+* Presentation Prep
+* Discuss if everyone looked into resources for the project.
+* Discuss distribution of code
+* Discuss code 2 starting soon
