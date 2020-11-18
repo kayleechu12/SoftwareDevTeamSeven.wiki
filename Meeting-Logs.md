@@ -186,3 +186,18 @@ What was achieved:
 * Discuss if everyone looked into resources for the project.
 * Discuss distribution of code
 * Discuss code 2 starting
+## Date: 11/18/20
+### Start Time: 11:00 am
+### End Time: 12:00 pm
+
+### Everyone attended the meeting.
+
+### Upcoming Due Dates:
+
+* Code 2 discussions
+* Presentation Stuff
+
+### Goals:
+* Discuss if everyone looked into resources for the project.
+* Discuss distribution of code
+* Discuss code 2 continuation
