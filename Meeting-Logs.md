@@ -201,3 +201,18 @@ What was achieved:
 * Discuss if everyone looked into resources for the project.
 * Discuss distribution of code
 * Discuss code 2 continuation
+## Date: 11/29/20
+### Start Time: 3:20 pm
+### End Time: 4:30 pm
+
+### Everyone attended the meeting.
+
+### Upcoming Due Dates:
+
+* Code 2 discussions
+* Presentation Stuff
+
+### Goals:
+* Discuss distribution of code
+* Discuss code 2 continuation
+* Discuss presentation order and practice for presentation.
